@@ -63,7 +63,7 @@ If working with smart contracts:
 ---
 
 ### **Step 7: Deployment**
-- Follow deployment guidelines in the [Deployment Wiki Page](#).
+- Follow deployment guidelines in the [Deployment Wiki Page](https://github.com/josenpuleo/sportmagic/wiki).
 - All changes must go through peer review and approval before deployment.
 
 ---
