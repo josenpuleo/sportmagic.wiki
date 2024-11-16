@@ -26,7 +26,7 @@ At the heart of SportMagic is a powerful **dual-token economy**:
 - **Fortuna Token (FRT)**: Your go-to token for gaming rewards, staking, and farming.
 - **SportMagic Master Token (MSC)**: The key to governance and long-term rewards.
 
-Want to learn more? Check out the [Ecosystem Overview](#).
+Want to learn more? Check out the [Ecosystem Overview](https://sportmagic.org/).
 
 ---
 
@@ -41,7 +41,7 @@ Want to learn more? Check out the [Ecosystem Overview](#).
    - Dive into games and start earning rewards!
    - Stake your FRT to earn MSC and additional bonuses.
 
-[Check the step-by-step guide here](#).
+[Check the step-by-step guide here](https://sportmagic.app/).
 
 ---
 
@@ -56,7 +56,7 @@ How does it work?
 - Smart contracts manage gaming, staking, and governance.
 - All transactions are transparent and secure.
 
-Learn more on our [Technology page](#).
+Learn more on our [Technology page](https://sportmagic.app/).
 
 ---
 
@@ -70,16 +70,16 @@ SportMagic is powered by YOU—the community. Here’s how you can make an impac
    - Stake your tokens and earn passive income.
    - Join events, airdrops, and community challenges.
 
-Want to contribute as a developer? Check out our [Developer Guide](#).
+Want to contribute as a developer? Check out our [Developer Guide](https://sportmagic.app/).
 
 ---
 
 ### **6. Roadmap & FAQs: What’s Next? 🛤️**
 
 #### Roadmap
-- **Q4 2024**: Platform launch with gaming and staking.
-- **Q1 2025**: New games and betting features.
-- **Q2 2025**: Expansion to global markets.
+- **Q1 2025**: Platform launch with ICO and staking.
+- **Q2 2025**: New games and betting features.
+- **Q3 2025**: Expansion to global markets.
 
 #### FAQs
 1. **What’s the difference between FRT and MSC?**
@@ -89,11 +89,9 @@ Want to contribute as a developer? Check out our [Developer Guide](#).
 
 ---
 
-### **Tips for a Great Wiki**
-- Use **links** to connect pages (e.g., [Technology](#) or [Community](#)).
-- Add **images** to make the Wiki visually appealing.
-- Include **call-to-action buttons** (e.g., "Get Started").
+### **Great Wiki**
+- **links** [Technology](https://sportmagic.app/) or 
+- **Our** [Community](https://x.com/SportMagicOrg)).
+- **Get Started** [HERE](https://sportmagic.org/)
 
 ---
-
-Would you like me to create more specific templates or add instructions for contributors and developers?
