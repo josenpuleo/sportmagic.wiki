@@ -58,7 +58,7 @@ Before contributing, ensure you have:
 ### **Step 6: Smart Contract Interaction**
 If working with smart contracts:
 1. Use the `wagmi` or `ethers.js` libraries to interact with blockchain assets.
-2. Refer to the [Smart Contract Documentation](#) for contract addresses and ABIs.
+2. Refer to the [Smart Contract Documentation](https://docs.sportmagic.org/) for contract addresses and ABIs.
 
 ---
 
