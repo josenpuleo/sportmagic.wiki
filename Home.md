@@ -1,7 +1,3 @@
-## Welcome to Sportmagic!
-Sportmagic is a cutting-edge cryptocurrency project designed to bridge gaming, decentralized finance (DeFi), and blockchain ecosystems. Through our platform, users can explore innovative ways to engage with digital assets, participate in token swaps, and explore gaming integrations powered by Polygon.
+### **Welcome to the SportMagic Wiki**
 
-**Key Features**:
-- Token management and swaps.
-- Polygon blockchain integration.
-- User-friendly gaming mechanics tied to cryptocurrency.
+SportMagic is a revolutionary blockchain-based gaming platform that leverages the transparency, security, and scalability of the Polygon blockchain to provide users with a fair and rewarding gaming experience. Below is a comprehensive guide to the project, its ecosystem, and how you can get involved.
