@@ -90,8 +90,8 @@ Want to contribute as a developer? Check out our [Developer Guide](https://sport
 ---
 
 ### **Great Wiki**
-- **links** [Technology](https://sportmagic.app/) or 
-- **Our** [Community](https://x.com/SportMagicOrg)).
+- **links** [Technology](https://sportmagic.app/) 
+- **Our** [Community](https://x.com/SportMagicOrg)
 - **Get Started** [HERE](https://sportmagic.org/)
 
 ---
